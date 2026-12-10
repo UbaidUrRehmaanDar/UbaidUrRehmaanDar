@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/01-kernel-boot.svg" alt="UbaidOS kernel" width="100%" />
+  <img src="./assets/01-kernel-boot.svg?v=2" alt="UbaidOS kernel" width="100%" />
 </div>
 
 <p align="center">
