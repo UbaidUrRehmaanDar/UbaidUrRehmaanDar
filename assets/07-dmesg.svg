@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240" role="img" aria-label="Boot log"><style>
+  text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+  .txt{fill:#E6EDF3}.dim{fill:#8B949E}.blue{fill:#58A6FF}.cyan{fill:#79C0FF}
+  .green{fill:#3FB950}.purp{fill:#D2A8FF}.yel{fill:#F1E05A}
+  .ln{opacity:0;animation:in .5s ease forwards}
+  .cur{animation:blink 1s steps(1) infinite}
+  .bar{transform-box:fill-box;transform-origin:left center;animation:grow 1.1s ease-out both}
+  .cell{animation:in .4s ease both}
+  .dot{animation:pulse 2s ease-in-out infinite}
+  @keyframes in{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes pulse{50%{opacity:.3}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.ln{opacity:1}}
+</style><g transform="translate(0 0)">
+<rect x="1" y="1" width="838" height="238" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+<path d="M1 13C1 6.4 6.4 1 13 1H827C833.6 1 839 6.4 839 13V38H1Z" fill="#161B22"/>
+<line x1="1" y1="38" x2="839" y2="38" stroke="#30363D"/>
+<circle cx="20" cy="20" r="5.5" fill="#FF5F56"/><circle cx="38" cy="20" r="5.5" fill="#FFBD2E"/><circle cx="56" cy="20" r="5.5" fill="#27C93F"/>
+<text x="74" y="24" font-size="12" class="dim">dmesg --follow // build-history.log</text>
+<text x="22" y="66" font-size="12" class="dim ln" style="animation-delay:0s;">[ 0.000000 ]</text><text x="120" y="66" font-size="12" class="txt ln" style="animation-delay:0s;">Initializing super/saiyan runtime environment...</text><text x="22" y="90" font-size="12" class="dim ln" style="animation-delay:0.35s;">[ 0.142088 ]</text><text x="120" y="90" font-size="12" class="txt ln" style="animation-delay:0.35s;">Mounting /dev/frontend (Vue, React, JavaScript, TypeScript)...</text><text x="22" y="114" font-size="12" class="dim ln" style="animation-delay:0.7s;">[ 0.308114 ]</text><text x="120" y="114" font-size="12" class="txt ln" style="animation-delay:0.7s;">Mounting /dev/systems (C#, PHP, Python)...</text><text x="22" y="138" font-size="12" class="dim ln" style="animation-delay:1.0499999999999998s;">[ 0.512770 ]</text><text x="120" y="138" font-size="12" class="txt ln" style="animation-delay:1.0499999999999998s;">Starting daemon khakras.service (music player, auth, playlists)...</text><text x="22" y="162" font-size="12" class="dim ln" style="animation-delay:1.4s;">[ 0.703319 ]</text><text x="120" y="162" font-size="12" class="txt ln" style="animation-delay:1.4s;">Deploying portfolio-bs7.pages.dev on Cloudflare Pages...</text><text x="22" y="186" font-size="12" class="dim ln" style="animation-delay:1.75s;">[ 0.881205 ]</text><text x="120" y="186" font-size="12" class="green ln" style="animation-delay:1.75s;">[ok] 0 stars across 18 repos</text><text x="22" y="210" font-size="12" class="dim ln" style="animation-delay:2.0999999999999996s;">[ 1.002447 ]</text><text x="120" y="210" font-size="12" class="yel ln" style="animation-delay:2.0999999999999996s;">Warning: idiot_in_motion running at 510 contributions/yr</text>
+</g></svg>
