@@ -120,6 +120,17 @@ function streaks(days) {
   return { current, longest };
 }
 
+// The avatar is inlined as a data URI rather than linked: GitHub's camo proxy
+// strips nested external refs inside an SVG served through <img>, leaving the
+// box empty. Base64 bytes travel with the file, so they always render.
+const AVATAR = (() => {
+  try {
+    return readFileSync(new URL('../assets/pixel-id.png', import.meta.url)).toString('base64');
+  } catch {
+    return null;
+  }
+})();
+
 // ---------- SVG building blocks ----------
 const STYLE = `<style>
   text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
@@ -177,10 +188,16 @@ function heroSvg(c) {
 ${T(28, 68, prompt, { c: 'blue' })}
 <rect class="cur" x="${(28 + prompt.length * 7.8 + 4).toFixed(1)}" y="55" width="8" height="15" fill="#3FB950"/>
 <rect x="28" y="84" width="132" height="130" rx="8" fill="#161B22" stroke="#30363D"/>
-${T(94, 122, '[ PIXEL_ID ]', { c: 'purp', s: 12, b: 1, a: 'middle', d: 0.2 })}
-${T(94, 146, `REPOS: ${c.user.public_repos}`, { s: 11, a: 'middle', d: 0.4 })}
-${T(94, 166, `STARS: ${c.stars}`, { s: 11, a: 'middle', d: 0.5 })}
-${T(94, 186, `CONTRIBS: ${c.contribs}`, { c: 'green', s: 11, a: 'middle', d: 0.6 })}
+<defs><clipPath id="pid"><rect x="28" y="84" width="132" height="130" rx="8"/></clipPath></defs>
+${AVATAR ? `<image x="28" y="84" width="132" height="130" preserveAspectRatio="xMidYMid slice" clip-path="url(#pid)" href="data:image/png;base64,${AVATAR}"/>` : ''}
+<g clip-path="url(#pid)">
+<rect x="28" y="84" width="132" height="21" fill="#161B22" opacity="0.86"/>
+<rect x="28" y="180" width="132" height="34" fill="#161B22" opacity="0.86"/>
+</g>
+<rect x="28" y="84" width="132" height="130" rx="8" fill="none" stroke="#30363D"/>
+${T(94, 99, '[ PIXEL_ID ]', { c: 'purp', s: 11, b: 1, a: 'middle', d: 0.2 })}
+${T(94, 194, `REPOS ${c.user.public_repos} · STARS ${c.stars}`, { s: 9, a: 'middle', d: 0.4 })}
+${T(94, 207, `CONTRIBS ${c.contribs}`, { c: 'green', s: 10, a: 'middle', d: 0.5 })}
 ${rows.map(([k, v, col], i) =>
   T(184, 102 + i * 22, k, { c: 'cyan', b: 1, d: 0.3 + i * 0.15 }) +
   T(275, 102 + i * 22, v, { c: col, d: 0.3 + i * 0.15 })).join('')}
