@@ -10,7 +10,7 @@
 </p>
 
 <div align="center">
-  <img src="./assets/02-activity.svg" alt="Recent activity" width="100%" />
+  <img src="./assets/02-activity.svg?v=2" alt="Recent activity" width="100%" />
   <img src="./assets/03-contrib-grid.svg" alt="Contribution grid" width="100%" />
   <img src="./assets/04-system-monitor.svg" alt="System monitor" width="100%" />
   <img src="./assets/05-classified.svg" alt="Private builds" width="100%" />

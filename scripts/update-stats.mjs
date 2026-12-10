@@ -152,7 +152,7 @@ const STYLE = `<style>
 const T = (x, y, text, o = {}) => {
   const { c = 'txt', s = 13, d = 0, b = 0, a, anim = 1, fill } = o;
   const cls = fill ? (anim ? 'ln' : '') : (anim ? `${c} ln` : c);
-  const style = `${anim ? `animation-delay:${d}s;` : ''}${fill ? `fill:${fill}` : ''}`;
+  const style = `${anim ? `animation-delay:${(+d).toFixed(2)}s;` : ''}${fill ? `fill:${fill}` : ''}`;
   return `<text x="${x}" y="${y}" font-size="${s}"${cls ? ` class="${cls}"` : ''}` +
     `${style ? ` style="${style}"` : ''}${b ? ' font-weight="bold"' : ''}` +
     `${a ? ` text-anchor="${a}"` : ''}>${esc(text)}</text>`;
@@ -226,8 +226,8 @@ function activitySvg(c) {
   const body = `${header}
 <line x1="22" y1="72" x2="818" y2="72" stroke="#21262D"/>
 ${rows}
-<line x1="22" y1="128" x2="818" y2="128" stroke="#21262D"/>
-${T(22, 152, `STREAK  ${c.current}d current · ${c.longest}d longest · ${c.contribs} contributions last year`, { c: 'green', s: 12, d: 0.9 })}`;
+<line x1="22" y1="143" x2="818" y2="143" stroke="#21262D"/>
+${T(22, 160, `STREAK  ${c.current}d current · ${c.longest}d longest · ${c.contribs} contributions last year`, { c: 'green', s: 12, d: 0.9 })}`;
   return svgDoc(840, 170, 'Recent activity', win(0, 0, 840, 170, 'ps aux --recent', body));
 }
 
