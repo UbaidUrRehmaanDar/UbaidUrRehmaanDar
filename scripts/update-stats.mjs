@@ -125,7 +125,7 @@ function streaks(days) {
 // box empty. Base64 bytes travel with the file, so they always render.
 const AVATAR = (() => {
   try {
-    return readFileSync(new URL('../assets/pixel-id.png', import.meta.url)).toString('base64');
+    return readFileSync(new URL('../assets/avatar.png', import.meta.url)).toString('base64');
   } catch {
     return null;
   }
@@ -195,7 +195,7 @@ ${AVATAR ? `<image x="28" y="84" width="132" height="130" preserveAspectRatio="x
 <rect x="28" y="180" width="132" height="34" fill="#161B22" opacity="0.86"/>
 </g>
 <rect x="28" y="84" width="132" height="130" rx="8" fill="none" stroke="#30363D"/>
-${T(94, 99, '[ PIXEL_ID ]', { c: 'purp', s: 11, b: 1, a: 'middle', d: 0.2 })}
+${T(94, 99, '[ PROFILE ]', { c: 'purp', s: 11, b: 1, a: 'middle', d: 0.2 })}
 ${T(94, 194, `REPOS ${c.user.public_repos} · STARS ${c.stars}`, { s: 9, a: 'middle', d: 0.4 })}
 ${T(94, 207, `CONTRIBS ${c.contribs}`, { c: 'green', s: 10, a: 'middle', d: 0.5 })}
 ${rows.map(([k, v, col], i) =>
