@@ -12,4 +12,4 @@
   @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
   @keyframes pulse{50%{opacity:.3}}
   @media (prefers-reduced-motion:reduce){*{animation:none!important}.ln{opacity:1}}
-</style><rect x="1" y="1" width="838" height="46" rx="10" fill="#161B22" stroke="#30363D"/><text x="20" y="30" font-size="12" class="dim">[ ⊞ UbaidOS v2026.12 ] | ● super/saiyan | 512 contrib | Lahore, PK | no signal</text></svg>
+</style><rect x="1" y="1" width="838" height="46" rx="10" fill="#161B22" stroke="#30363D"/><text x="20" y="30" font-size="12" class="dim">[ ⊞ UbaidOS v2026.12 ] | ● super/saiyan | 517 contrib | Lahore, PK | no signal</text></svg>
