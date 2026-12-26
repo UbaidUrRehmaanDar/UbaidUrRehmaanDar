@@ -22,7 +22,7 @@
 | Process | Stack | Description | Status |
 | :--- | :--- | :--- | :--- |
 | [`khakras`](https://github.com/UbaidUrRehmaanDar/khakras) | `JavaScript` | Music player with auth, playlists and custom UI | `IDLE` |
-| [`portfolio`](https://github.com/UbaidUrRehmaanDar/portfolio) | `Vue` | Developer portfolio (portfolio-bs7.pages.dev) | `ACTIVE` |
+| [`portfolio`](https://github.com/UbaidUrRehmaanDar/portfolio) | `Vue` | Developer portfolio (portfolio-bs7.pages.dev) | `IDLE` |
 | [`Versus-Void`](https://github.com/UbaidUrRehmaanDar/Versus-Void) | `C#` | Game / interactive systems project | `IDLE` |
 | [`Rawty-Shawty`](https://github.com/UbaidUrRehmaanDar/Rawty-Shawty) | `Vue` | Frontend web application | `IDLE` |
 | [`sccd`](https://github.com/UbaidUrRehmaanDar/sccd) | `JavaScript` | Core JavaScript experiments & modules | `IDLE` |
@@ -96,4 +96,4 @@
   <img src="./assets/08-taskbar.svg" alt="Taskbar" width="100%" />
 </div>
 
-<p align="center"><sub>last sync: 2026-12-26 03:58 UTC · 5 followers · 8 following · uptime 2y 230d</sub></p>
+<p align="center"><sub>last sync: 2026-12-26 12:11 UTC · 5 followers · 8 following · uptime 2y 231d</sub></p>
