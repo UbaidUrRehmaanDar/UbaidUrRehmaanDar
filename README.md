@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://portfolio-bs7.pages.dev/"><img src="https://img.shields.io/badge/Portfolio.app-0D1117?style=for-the-badge&logo=vercel&logoColor=58A6FF&labelColor=161B22" /></a>
-  <a href="https://github.com/UbaidUrRehmaanDar?tab=repositories"><img src="https://img.shields.io/badge/Repos_(19)-0D1117?style=for-the-badge&logo=github&logoColor=3FB950&labelColor=161B22" /></a>
+  <a href="https://github.com/UbaidUrRehmaanDar?tab=repositories"><img src="https://img.shields.io/badge/Repos_(21)-0D1117?style=for-the-badge&logo=github&logoColor=3FB950&labelColor=161B22" /></a>
   <a href="https://github.com/UbaidUrRehmaanDar?tab=stars"><img src="https://img.shields.io/badge/Stars_(0)-0D1117?style=for-the-badge&logo=github&logoColor=F1E05A&labelColor=161B22" /></a>
   <a href="mailto:ubaidurrehmaan2004@gmail.com"><img src="https://img.shields.io/badge/Mail.sh-0D1117?style=for-the-badge&logo=gmail&logoColor=F85149&labelColor=161B22" /></a>
 </p>
@@ -96,4 +96,4 @@
   <img src="./assets/08-taskbar.svg" alt="Taskbar" width="100%" />
 </div>
 
-<p align="center"><sub>last sync: 2026-12-27 03:40 UTC · 5 followers · 8 following · uptime 2y 231d</sub></p>
+<p align="center"><sub>last sync: 2026-12-27 12:26 UTC · 5 followers · 8 following · uptime 2y 232d</sub></p>
