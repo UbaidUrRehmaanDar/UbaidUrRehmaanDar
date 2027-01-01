@@ -17,7 +17,7 @@
 <path d="M1 13C1 6.4 6.4 1 13 1H827C833.6 1 839 6.4 839 13V38H1Z" fill="#161B22"/>
 <line x1="1" y1="38" x2="839" y2="38" stroke="#30363D"/>
 <circle cx="20" cy="20" r="5.5" fill="#FF5F56"/><circle cx="38" cy="20" r="5.5" fill="#FFBD2E"/><circle cx="56" cy="20" r="5.5" fill="#27C93F"/>
-<text x="74" y="24" font-size="12" class="dim">ubaid-os // @UbaidUrRehmaanDar // kernel-2026.12</text>
+<text x="74" y="24" font-size="12" class="dim">ubaid-os // @UbaidUrRehmaanDar // kernel-2027.01</text>
 
 <text x="28" y="68" font-size="13" class="blue ln" style="animation-delay:0.00s;">ubaid@github:~$ neofetch --profile</text>
 <rect class="cur" x="297.2" y="55" width="8" height="15" fill="#3FB950"/>
